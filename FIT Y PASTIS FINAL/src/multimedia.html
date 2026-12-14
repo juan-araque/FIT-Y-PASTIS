@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vídeo, audio e imágenes de Fit y Pastis.">
+    <title>Multimedia | Fit y Pastis</title>
+    <link rel="stylesheet" href="mi_scss/multimedia.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="logo" href="index.html">FIT Y PASTIS</a>
+            <nav aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="productos.html">Productos</a>
+                <a href="multimedia.html" aria-current="page">Multimedia</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Multimedia</h1>
+        <p class="intro">Descubre Fit y Pastis en vídeo, sonido e imágenes.</p>
+
+        <div class="players">
+            <section aria-labelledby="video-title">
+                <h2 id="video-title">Vídeo de entrenamiento</h2>
+                <video controls playsinline preload="none" poster="media/img-optimizado/pexels-amino-800.jpg" aria-label="Vídeo de entrenamiento en el gimnasio">
+                    <source src="media/video/Video-Gym.webm" type="video/webm">
+                    <source src="media/video/Video-Gym.mp4" type="video/mp4">
+                    Tu navegador no admite vídeo HTML5.
+                </video>
+                <p class="fallback">¿No puedes verlo? <a href="media/video/Video-Gym.mp4">Descarga el vídeo en MP4</a>.</p>
+            </section>
+
+            <section aria-labelledby="audio-title">
+                <h2 id="audio-title">Sonido ambiente</h2>
+                <p>Escucha nuestra pista de audio.</p>
+                <audio controls preload="none" aria-label="Pista de sonido ambiente">
+                    <source src="media/audio/ambiente.ogg" type="audio/ogg">
+                    <source src="media/audio/ambiente.mp3" type="audio/mpeg">
+                    <source src="media/audio/ambiente.wav" type="audio/wav">
+                    Tu navegador no admite audio HTML5.
+                </audio>
+                <p class="fallback">¿No puedes escucharlo? <a href="media/audio/ambiente.mp3">Descarga el audio en MP3</a>.</p>
+            </section>
+        </div>
+
+        <section class="gallery" aria-labelledby="gallery-title">
+            <h2 id="gallery-title">Galería de imágenes</h2>
+            <div class="gallery-grid">
+                <figure>
+                    <picture>
+                        <source type="image/webp" srcset="media/img-optimizado/pexels-amino.webp 450w, media/img-optimizado/pexels-amino-800.webp 800w, media/img-optimizado/pexels-amino-1600.webp 1600w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 932px) 32vw, 290px">
+                        <img src="media/img-optimizado/pexels-amino-800.jpg" srcset="media/img-optimizado/pexels-amino-400.jpg 400w, media/img-optimizado/pexels-amino-800.jpg 800w, media/img-optimizado/pexels-amino-1600.jpg 1600w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 932px) 32vw, 290px" width="800" height="1422" alt="Bote de aminoácidos en un gimnasio, con un deportista al fondo." loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>Entrenamiento</figcaption>
+                </figure>
+                <figure>
+                    <picture>
+                        <source type="image/webp" srcset="media/img-optimizado/pexels-mujer.webp 400w, media/img-optimizado/pexels-mujer-800.webp 800w, media/img-optimizado/pexels-mujer-1600.webp 1600w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 932px) 32vw, 290px">
+                        <img src="media/img-optimizado/pexels-mujer-800.jpg" srcset="media/img-optimizado/pexels-mujer-400.jpg 400w, media/img-optimizado/pexels-mujer-800.jpg 800w, media/img-optimizado/pexels-mujer-1600.jpg 1600w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 932px) 32vw, 290px" width="800" height="1200" alt="Mujer sentada con un mezclador junto a varios productos de nutrición deportiva." loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>Recuperación</figcaption>
+                </figure>
+                <figure>
+                    <picture>
+                        <source type="image/webp" srcset="media/img-optimizado/pexels-protein.webp 400w, media/img-optimizado/pexels-protein-800.webp 800w, media/img-optimizado/pexels-protein-1600.webp 1600w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 932px) 32vw, 290px">
+                        <img src="media/img-optimizado/pexels-protein-800.jpg" srcset="media/img-optimizado/pexels-protein-400.jpg 400w, media/img-optimizado/pexels-protein-800.jpg 800w, media/img-optimizado/pexels-protein-1600.jpg 1600w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 932px) 32vw, 290px" width="800" height="1200" alt="Persona sujetando un bote de proteína aislada." loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>Nutrición</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container"><a href="index.html">Volver al inicio</a></div>
+    </footer>
+    <script src="js/multimedia.js" defer></script>
+</body>
+</html>
